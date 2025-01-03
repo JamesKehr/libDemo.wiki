@@ -33,7 +33,7 @@ The Command and Segment demo types use Invoke-Command to execute the entire comm
   - The pwsh.exe arguments are: "-NoProfile -NoProfileLoadTime -NoLogo -ep Bypass -wd `"$($this.DemoFile.DirectoryName)`" -File `".\$($this.DemoFile.Name)`""
   - Line numbers are Enabled by default.
 
-# Parameters
+# Syntax
 
 ## Command
 
