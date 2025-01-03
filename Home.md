@@ -4,7 +4,7 @@ There are not a lot of options for libDemo. This is the advantage of having time
 
 # Cmdlets
 
-## [Initialize-Demo](/Initialize%E2%80%90Demo)
+## [Initialize-Demo](https://github.com/JamesKehr/libDemo/wiki/Initialize%E2%80%90Demo)
 
 Creates the mandatory libDemo object. The other cmdlets will fail if the demo has not been initialized first.
 
