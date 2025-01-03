@@ -168,7 +168,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-## Comment
+## -Comment
 
 Adds a persistent comment line to the top of the demo.
 
@@ -183,7 +183,7 @@ Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
-## DisableLineNumbers
+## -DisableLineNumbers
 
 Disables line numbers in the demo. By default, the Command type disables line numbers, the Segment and File types enable line numbers.
 
@@ -199,7 +199,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-## File
+## -File
 
 Uses a script file to create the demo presentation. The file extension must be ps1 or psm1.
 
@@ -215,7 +215,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-## Segment
+## -Segment
 
 Adds a demo where the commands cannot be contained into a single console window. The entire command set must be broken up into a string array ([string[]]).
 
