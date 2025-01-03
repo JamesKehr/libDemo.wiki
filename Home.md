@@ -30,4 +30,4 @@ Runs the demo.
 
 # Samples
 
-Coming soon(TM)!
+See: https://github.com/JamesKehr/libDemo/blob/main/Start-DemoDemoDemo.ps1
