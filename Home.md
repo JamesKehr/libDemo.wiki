@@ -16,7 +16,7 @@ Adds a command to the demo.
 
 The Set-DemoColor cmdlet can be used to change a syntax highlight color. Please read the cmdlet wiki for important information if you plan to change the color scheme!
 
-## Get-DemoColor
+## [Get-DemoColor](https://github.com/JamesKehr/libDemo/wiki/Get%E2%80%90DemoColor)
 
 Outputs the ASCII escape sequence used by a highlight color or, with the -All parameter, outputs the name and sequence of each color, highlighted in the corresponding color.
 
