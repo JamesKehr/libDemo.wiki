@@ -20,7 +20,8 @@ The Set-DemoColor cmdlet can be used to change a syntax highlight color. Please 
 
 Outputs the ASCII escape sequence used by a highlight color or, with the -All parameter, outputs the name and sequence of each color, highlighted in the corresponding color.
 
-![image](https://github.com/user-attachments/assets/8169e22d-e939-4b4e-9bbf-afdaa1c26aa4)
+![image](https://github.com/user-attachments/assets/fc106557-3f55-4b29-a3b0-44793e121b1b)
+
 
 ## Start-Demo
 
