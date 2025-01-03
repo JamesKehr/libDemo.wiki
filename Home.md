@@ -12,7 +12,7 @@ Creates the mandatory libDemo object. The other cmdlets will fail if the demo ha
 
 Adds a command to the demo.
 
-## Set-DemoColor
+## [Set-DemoColor](https://github.com/JamesKehr/libDemo/wiki/Set%E2%80%90DemoColor)
 
 The Set-DemoColor cmdlet can be used to change a syntax highlight color. Please read the cmdlet wiki for important information if you plan to change the color scheme!
 
