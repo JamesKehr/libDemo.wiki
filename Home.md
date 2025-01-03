@@ -23,7 +23,7 @@ Outputs the ASCII escape sequence used by a highlight color or, with the -All pa
 ![image](https://github.com/user-attachments/assets/fc106557-3f55-4b29-a3b0-44793e121b1b)
 
 
-## Start-Demo
+## [Start-Demo](https://github.com/JamesKehr/libDemo/wiki/Start%E2%80%90Demo)
 
 Runs the demo.
 
