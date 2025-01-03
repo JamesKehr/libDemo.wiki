@@ -8,7 +8,7 @@ There are not a lot of options for libDemo. This is the advantage of having time
 
 Creates the mandatory libDemo object. The other cmdlets will fail if the demo has not been initialized first.
 
-## Add-DemoCommand
+## [Add-DemoCommand](https://github.com/JamesKehr/libDemo/wiki/Add%E2%80%90DemoCommand)
 
 Adds a command to the demo.
 
